@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023336680711659520",
+    "conversation_id": "2113594832967061809",
+    "created_at": "2026-10-24T03:31:23.000Z",
+    "display_text_range": [
+      9,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T04:31:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113835721480188063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2079489775955034112",
+          "start": 0,
+          "username": "ranow7a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113835721480188063",
+    "in_reply_to_user_id": "2079489775955034112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113594832967061809",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ranow7a 怎么给仇人联系方式发出来了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2113594823081078784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVT_SxTaMAAxe7E.jpg",
+        "width": 472
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2113594823085367296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVT_SxUboAADOeh.jpg",
+        "width": 472
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023336680711659520",
+        "conversation_id": "2113594832967061809",
+        "created_at": "2026-10-24T03:31:23.000Z",
+        "display_text_range": [
+          9,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:31:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113835721480188063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2079489775955034112",
+              "start": 0,
+              "username": "ranow7a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113835721480188063",
+        "in_reply_to_user_id": "2079489775955034112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113594832967061809",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ranow7a 怎么给仇人联系方式发出来了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113594823081078784",
+            "3_2113594823085367296"
+          ]
+        },
+        "author_id": "2079489775955034112",
+        "conversation_id": "2113594832967061809",
+        "created_at": "2026-10-23T11:34:11.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:34:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113594832967061809"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hr8sPDdpLu",
+              "end": 27,
+              "expanded_url": "https://x.com/ranow7a/status/2113594832967061809/photo/1",
+              "media_key": "3_2113594823081078784",
+              "start": 4,
+              "url": "https://t.co/Hr8sPDdpLu"
+            },
+            {
+              "display_url": "pic.x.com/Hr8sPDdpLu",
+              "end": 27,
+              "expanded_url": "https://x.com/ranow7a/status/2113594832967061809/photo/1",
+              "media_key": "3_2113594823085367296",
+              "start": 4,
+              "url": "https://t.co/Hr8sPDdpLu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113594832967061809",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113594823081078784"
+          },
+          {
+            "media_key": "3_2113594823085367296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 94633,
+          "like_count": 197,
+          "quote_count": 2,
+          "reply_count": 129,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "他咋了 https://t.co/Hr8sPDdpLu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113835721480188063",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 46,
+          "like_count": 124,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 315
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T08:53:39.000Z",
+        "description": "不加v 不互关 不约炮 私信随缘回\nngl: https://t.co/Hfg3zMe3SP",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/35t3rr",
+                "end": 46,
+                "expanded_url": "https://ngl.link/35t3rr",
+                "start": 23,
+                "url": "https://t.co/Hfg3zMe3SP"
+              }
+            ]
+          }
+        },
+        "id": "2079489775955034112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113821148656132158",
+        "name": "35t3rr^",
+        "pinned_tweet_id": "2112562006452777370",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109688679312834562/n2_eaEs4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 625,
+          "following_count": 15,
+          "like_count": 607,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 356
+        },
+        "url": "",
+        "username": "ranow7a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

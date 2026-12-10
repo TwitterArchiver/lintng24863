@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023336680711659520",
+    "conversation_id": "2111412135498830335",
+    "created_at": "2026-10-17T18:07:13.000Z",
+    "display_text_range": [
+      8,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T19:07:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111519414931816716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1999896423270367232",
+          "start": 0,
+          "username": "Kuva2i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111519414931816716",
+    "in_reply_to_user_id": "1999896423270367232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111412135498830335",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kuva2i 就天天让我打开这个傻逼软件看这些逼东西"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 801,
+        "media_key": "3_2111412113415790592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0-IWKa4AAVET6.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2472,
+        "media_key": "3_2111412120684474368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0-IxPaMAAFwNg.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2322,
+        "media_key": "3_2111412129245040640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0-JRIaEAATVKh.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023336680711659520",
+        "conversation_id": "2111412135498830335",
+        "created_at": "2026-10-17T18:07:13.000Z",
+        "display_text_range": [
+          8,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:07:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111519414931816716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1999896423270367232",
+              "start": 0,
+              "username": "Kuva2i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111519414931816716",
+        "in_reply_to_user_id": "1999896423270367232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111412135498830335",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kuva2i 就天天让我打开这个傻逼软件看这些逼东西"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111412113415790592",
+            "3_2111412120684474368",
+            "3_2111412129245040640"
+          ]
+        },
+        "author_id": "1999896423270367232",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111412135498830335",
+        "created_at": "2026-10-17T11:00:55.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:00:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111412135498830335"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HP1vNfyRuE",
+              "end": 42,
+              "expanded_url": "https://x.com/Kuva2i/status/2111412135498830335/photo/1",
+              "media_key": "3_2111412113415790592",
+              "start": 19,
+              "url": "https://t.co/HP1vNfyRuE"
+            },
+            {
+              "display_url": "pic.x.com/HP1vNfyRuE",
+              "end": 42,
+              "expanded_url": "https://x.com/Kuva2i/status/2111412135498830335/photo/1",
+              "media_key": "3_2111412120684474368",
+              "start": 19,
+              "url": "https://t.co/HP1vNfyRuE"
+            },
+            {
+              "display_url": "pic.x.com/HP1vNfyRuE",
+              "end": 42,
+              "expanded_url": "https://x.com/Kuva2i/status/2111412135498830335/photo/1",
+              "media_key": "3_2111412129245040640",
+              "start": 19,
+              "url": "https://t.co/HP1vNfyRuE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111412135498830335",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111412113415790592"
+          },
+          {
+            "media_key": "3_2111412120684474368"
+          },
+          {
+            "media_key": "3_2111412129245040640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 209507,
+          "like_count": 164,
+          "quote_count": 0,
+          "reply_count": 103,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "逆天45岁鬼父让女儿怀孕老冯还原谅了 https://t.co/HP1vNfyRuE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111519414931816716",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139,
+          "following_count": 45,
+          "like_count": 114,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 300
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-13T17:38:36.000Z",
+        "description": "持续浇朋友中\n两性 人性 社会热点分享\n媒体运营从业者",
+        "id": "1999896423270367232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111498639885697099",
+        "name": "在禾（广浇友）",
+        "pinned_tweet_id": "2109987676892070281",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999896423270367232/1790794784",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105359678779879424/GagAZY-B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3931,
+          "following_count": 4226,
+          "like_count": 3533,
+          "listed_count": 0,
+          "media_count": 168,
+          "tweet_count": 6617
+        },
+        "url": "",
+        "username": "Kuva2i",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

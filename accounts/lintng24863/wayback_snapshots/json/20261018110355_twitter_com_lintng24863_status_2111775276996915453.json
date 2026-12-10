@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023336680711659520",
+    "conversation_id": "2111775276996915453",
+    "created_at": "2026-10-18T11:03:55.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:03:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111775276996915453"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2111775276996915453",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "是不是我真的不会与人交往    他们上来就说宝宝你好美好漂亮什么的   我会下意识觉得这个人不怀好意   而且他们讨论我  我全听见了    可我不知道说什么  也懒得去说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023336680711659520",
+        "conversation_id": "2111775276996915453",
+        "created_at": "2026-10-18T11:03:55.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:03:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111775276996915453"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111775276996915453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "是不是我真的不会与人交往    他们上来就说宝宝你好美好漂亮什么的   我会下意识觉得这个人不怀好意   而且他们讨论我  我全听见了    可我不知道说什么  也懒得去说"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111775276996915453",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 45,
+          "like_count": 116,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 306
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

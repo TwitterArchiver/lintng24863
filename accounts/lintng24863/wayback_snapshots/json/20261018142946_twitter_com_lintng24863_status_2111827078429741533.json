@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023336680711659520",
+    "conversation_id": "2111329124510003413",
+    "created_at": "2026-10-18T14:29:46.000Z",
+    "display_text_range": [
+      30,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:29:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111827078429741533"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2102927466419589120",
+          "start": 0,
+          "username": "yuyujiang1314"
+        },
+        {
+          "end": 29,
+          "id": "2098823008022671360",
+          "start": 15,
+          "username": "DearDoll_Love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111827078429741533",
+    "in_reply_to_user_id": "2102927466419589120",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111472387992826214",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuyujiang1314 @DearDoll_Love 点了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023336680711659520",
+        "conversation_id": "2111329124510003413",
+        "created_at": "2026-10-18T14:29:46.000Z",
+        "display_text_range": [
+          30,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:29:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111827078429741533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2102927466419589120",
+              "start": 0,
+              "username": "yuyujiang1314"
+            },
+            {
+              "end": 29,
+              "id": "2098823008022671360",
+              "start": 15,
+              "username": "DearDoll_Love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111827078429741533",
+        "in_reply_to_user_id": "2102927466419589120",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111472387992826214",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuyujiang1314 @DearDoll_Love 点了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102927466419589120",
+        "conversation_id": "2111329124510003413",
+        "created_at": "2026-10-17T15:00:21.000Z",
+        "display_text_range": [
+          15,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:00:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111472387992826214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2098823008022671360",
+              "start": 0,
+              "username": "DearDoll_Love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111472387992826214",
+        "in_reply_to_user_id": "2098823008022671360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6214,
+          "like_count": 172,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111329124510003413",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DearDoll_Love 有的男的调教说啥“你和你妈是一样的扫货对不对”什么的 给我的感觉就纯属有病"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111827078429741533",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 142,
+          "following_count": 46,
+          "like_count": 116,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T01:09:51.000Z",
+        "description": "为了玩而玩",
+        "id": "2102927466419589120",
+        "is_identity_verified": false,
+        "location": "冰岛",
+        "most_recent_tweet_id": "2111485152136516062",
+        "name": "忧郁是种天赋",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102927466419589120/1790453947",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103942463081852928/44UlXk___normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 5,
+          "like_count": 18,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "yuyujiang1314",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T17:16:59.000Z",
+        "description": "原来我们都如此可爱的存在着\n严格遵守X规则 我是真人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FreeXOvO.t.me",
+                "end": 23,
+                "expanded_url": "http://FreeXOvO.t.me",
+                "start": 0,
+                "url": "https://t.co/zil6ucftLz"
+              }
+            ]
+          }
+        },
+        "id": "2098823008022671360",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2111786019121152244",
+        "name": "FreeX",
+        "pinned_tweet_id": "2108932950465339868",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098823008022671360/1791781029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104886438827536384/ikqjGx29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19353,
+          "following_count": 2,
+          "like_count": 1104,
+          "listed_count": 10,
+          "media_count": 100,
+          "tweet_count": 478
+        },
+        "url": "https://t.co/zil6ucftLz",
+        "username": "DearDoll_Love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

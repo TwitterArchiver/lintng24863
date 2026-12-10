@@ -1,0 +1,177 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023336680711659520",
+    "conversation_id": "2118668838921478376",
+    "created_at": "2026-11-07T07:36:22.000Z",
+    "display_text_range": [
+      10,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:36:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118970803299791134"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2073008409675546624",
+          "start": 0,
+          "username": "Yangmlcv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118970803299791134",
+    "in_reply_to_user_id": "2073008409675546624",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118955398548029902",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yangmlcv 老婆qwq"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2118955398548029902].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2118955398548029902",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2118955398548029902"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023336680711659520",
+        "conversation_id": "2118668838921478376",
+        "created_at": "2026-11-07T07:36:22.000Z",
+        "display_text_range": [
+          10,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:36:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118970803299791134"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2073008409675546624",
+              "start": 0,
+              "username": "Yangmlcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118970803299791134",
+        "in_reply_to_user_id": "2073008409675546624",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118955398548029902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yangmlcv 老婆qwq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118970803299791134",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 163,
+          "following_count": 49,
+          "like_count": 135,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 322
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-03T11:39:18.000Z",
+        "description": "",
+        "id": "2073008409675546624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118955398548029902",
+        "name": "☆",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073008409675546624/1783102334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073011700304150528/9w_VbQul_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 6,
+          "like_count": 52,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 1
+        },
+        "url": "",
+        "username": "Yangmlcv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

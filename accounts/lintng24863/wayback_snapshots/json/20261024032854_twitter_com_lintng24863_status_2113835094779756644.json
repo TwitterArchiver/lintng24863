@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2023336680711659520",
+    "conversation_id": "2113217214153445497",
+    "created_at": "2026-10-24T03:28:54.000Z",
+    "display_text_range": [
+      14,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T04:28:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113835094779756644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2096845409763377152",
+          "start": 0,
+          "username": "Xingqierdpri"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113835094779756644",
+    "in_reply_to_user_id": "2096845409763377152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113217214153445497",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xingqierdpri 还是忘不了我有一次od上劲上美了  被发现去医院   医生让我透析"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113217203407581184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVOn2aZacAA51Hd.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2023336680711659520",
+        "conversation_id": "2113217214153445497",
+        "created_at": "2026-10-24T03:28:54.000Z",
+        "display_text_range": [
+          14,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:28:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113835094779756644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2096845409763377152",
+              "start": 0,
+              "username": "Xingqierdpri"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113835094779756644",
+        "in_reply_to_user_id": "2096845409763377152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113217214153445497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xingqierdpri 还是忘不了我有一次od上劲上美了  被发现去医院   医生让我透析"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113217203407581184"
+          ]
+        },
+        "author_id": "2096845409763377152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113217214153445497",
+        "created_at": "2026-10-22T10:33:40.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:33:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113217214153445497"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/j4vQsOJQJi",
+              "end": 45,
+              "expanded_url": "https://x.com/Xingqierdpri/status/2113217214153445497/photo/1",
+              "media_key": "3_2113217203407581184",
+              "start": 22,
+              "url": "https://t.co/j4vQsOJQJi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113217214153445497",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113217203407581184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 52358,
+          "like_count": 453,
+          "quote_count": 8,
+          "reply_count": 142,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "看到抖音这些吃了几片去洗胃的什么时候能绷住 https://t.co/j4vQsOJQJi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113835094779756644",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 46,
+          "like_count": 123,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 313
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T06:18:47.000Z",
+        "description": "低精力随回/不喜欢被过多打扰\n负面多/半休学状态/放养/人穷事多\n希望遇到我的天使们一起走出炼狱迎接天堂洗礼\n小号防炸@Xueqinggsif",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Xueqinggsif"
+              }
+            ]
+          }
+        },
+        "id": "2096845409763377152",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2113704363004981434",
+        "name": "血清（4.0）",
+        "pinned_tweet_id": "2102674264281485347",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096845409763377152/1791144350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106839158610374656/YT1Jan-q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 305,
+          "following_count": 248,
+          "like_count": 2789,
+          "listed_count": 0,
+          "media_count": 129,
+          "tweet_count": 1303
+        },
+        "url": "",
+        "username": "Xingqierdpri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

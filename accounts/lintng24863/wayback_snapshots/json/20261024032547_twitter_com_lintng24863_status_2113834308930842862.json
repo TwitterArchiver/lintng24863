@@ -1,0 +1,188 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113834231088746496"
+      ]
+    },
+    "author_id": "2023336680711659520",
+    "conversation_id": "2113834308930842862",
+    "created_at": "2026-10-24T03:25:47.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T04:25:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113834308930842862"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xTMnhuzGcD",
+          "end": 31,
+          "expanded_url": "https://x.com/lintng24863/status/2113834308930842862/video/1",
+          "media_key": "13_2113834231088746496",
+          "start": 8,
+          "url": "https://t.co/xTMnhuzGcD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113834308930842862",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2113834231088746496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我好想出院od https://t.co/xTMnhuzGcD"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9681,
+        "height": 1920,
+        "media_key": "13_2113834231088746496",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113834231088746496/img/UcaLrvKVMvGRvCso.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113834231088746496/vid/avc1/320x568/VYYi5NGbL-zIO8bX.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113834231088746496/vid/avc1/1080x1920/BbpFU9AJfdz2-E0z.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113834231088746496/vid/avc1/720x1280/Q12l036dkTCPuMo5.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113834231088746496/pl/LpvG9JZdmQ1IGLRM.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113834231088746496/vid/avc1/480x852/9FJXF4aj3xg_8A9G.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113834231088746496"
+          ]
+        },
+        "author_id": "2023336680711659520",
+        "conversation_id": "2113834308930842862",
+        "created_at": "2026-10-24T03:25:47.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113834308930842862"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xTMnhuzGcD",
+              "end": 31,
+              "expanded_url": "https://x.com/lintng24863/status/2113834308930842862/video/1",
+              "media_key": "13_2113834231088746496",
+              "start": 8,
+              "url": "https://t.co/xTMnhuzGcD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113834308930842862",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113834231088746496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我好想出院od https://t.co/xTMnhuzGcD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-16T10:00:42.000Z",
+        "description": "od/双相/堕落/餐券/阴暗/缺爱/双性恋/湖南\n想和同好互fo 如果没有回fo请私信我qwq\n无聊和我同城的人可以来找我玩\n一个无人在意的社交孤儿",
+        "id": "2023336680711659520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113834308930842862",
+        "name": "思痛",
+        "pinned_tweet_id": "2054509094925689018",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023336680711659520/1778739203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049847795666849792/23s_rbJK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 46,
+          "like_count": 123,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 312
+        },
+        "url": "",
+        "username": "lintng24863",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
